@@ -1,0 +1,186 @@
+{
+  "intercept": -0.18890498971428976,
+  "terms": [
+    {
+      "feature": "age",
+      "level": null,
+      "mean": 54.43894389438944,
+      "scale": 9.023734831198377,
+      "weight": 0.19254163051471224
+    },
+    {
+      "feature": "trestbps",
+      "level": null,
+      "mean": 131.68976897689768,
+      "scale": 17.570681239512474,
+      "weight": 0.25766540319487646
+    },
+    {
+      "feature": "chol",
+      "level": null,
+      "mean": 246.69306930693068,
+      "scale": 51.69140647264888,
+      "weight": 0.2048716258848512
+    },
+    {
+      "feature": "thalach",
+      "level": null,
+      "mean": 149.6072607260726,
+      "scale": 22.837224550493115,
+      "weight": -0.4795859170441199
+    },
+    {
+      "feature": "oldpeak",
+      "level": null,
+      "mean": 1.0396039603960396,
+      "scale": 1.1591574732421357,
+      "weight": 0.6515184525538943
+    },
+    {
+      "feature": "sex",
+      "level": null,
+      "mean": 0.6798679867986799,
+      "scale": 0.4665270703024544,
+      "weight": 0.7425787242394514
+    },
+    {
+      "feature": "fbs",
+      "level": null,
+      "mean": 0.1485148514851485,
+      "scale": 0.3556096038825336,
+      "weight": 0.011846503374220559
+    },
+    {
+      "feature": "exang",
+      "level": null,
+      "mean": 0.32673267326732675,
+      "scale": 0.4690185854386941,
+      "weight": 0.3533974336569167
+    },
+    {
+      "feature": "cp",
+      "level": 1.0,
+      "mean": 0.07590759075907591,
+      "scale": 0.2648501999701507,
+      "weight": -0.2521357892854487
+    },
+    {
+      "feature": "cp",
+      "level": 2.0,
+      "mean": 0.16501650165016502,
+      "scale": 0.37119544155782175,
+      "weight": -0.13392155685054405
+    },
+    {
+      "feature": "cp",
+      "level": 3.0,
+      "mean": 0.2838283828382838,
+      "scale": 0.45085455740592106,
+      "weight": -0.3263575818069752
+    },
+    {
+      "feature": "cp",
+      "level": 4.0,
+      "mean": 0.4752475247524752,
+      "scale": 0.4993869391254845,
+      "weight": 0.527905453843954
+    },
+    {
+      "feature": "restecg",
+      "level": 0.0,
+      "mean": 0.49834983498349833,
+      "scale": 0.4999972769480033,
+      "weight": -0.10662738438049456
+    },
+    {
+      "feature": "restecg",
+      "level": 1.0,
+      "mean": 0.013201320132013201,
+      "scale": 0.1141360822824461,
+      "weight": 0.035723303620164994
+    },
+    {
+      "feature": "restecg",
+      "level": 2.0,
+      "mean": 0.4884488448844885,
+      "scale": 0.49986655300739663,
+      "weight": 0.09849845647947339
+    }
+  ],
+  "range": {
+    "age": [
+      29.0,
+      77.0
+    ],
+    "trestbps": [
+      94.0,
+      200.0
+    ],
+    "chol": [
+      126.0,
+      564.0
+    ],
+    "thalach": [
+      71.0,
+      202.0
+    ],
+    "oldpeak": [
+      0.0,
+      6.2
+    ]
+  },
+  "results": {
+    "cleveland": {
+      "patients": 303,
+      "with_disease": 139,
+      "always_guess_commonest": 0.5412541254125413,
+      "accuracy": 0.7848184818481848,
+      "sensitivity": 0.7266187050359711,
+      "specificity": 0.8341463414634145,
+      "auc": 0.8697183716441481,
+      "accuracy_range": [
+        0.768976897689769,
+        0.7953795379537953
+      ]
+    },
+    "cleveland_with_imaging": {
+      "accuracy": 0.8409240924092408,
+      "sensitivity": 0.7892086330935253,
+      "specificity": 0.8847560975609756,
+      "auc": 0.9057159150728197,
+      "accuracy_range": [
+        0.8250825082508251,
+        0.8547854785478548
+      ]
+    },
+    "other_hospitals": {
+      "hungarian": {
+        "patients": 293,
+        "with_disease": 106,
+        "always_guess_commonest": 0.6382252559726962,
+        "accuracy": 0.8088737201365188,
+        "sensitivity": 0.7830188679245284,
+        "specificity": 0.8235294117647058,
+        "auc": 0.8776107355463627
+      },
+      "switzerland": {
+        "patients": 123,
+        "with_disease": 115,
+        "always_guess_commonest": 0.9349593495934959,
+        "accuracy": 0.7560975609756098,
+        "sensitivity": 0.7739130434782608,
+        "specificity": 0.5,
+        "auc": 0.7608695652173912
+      },
+      "va": {
+        "patients": 199,
+        "with_disease": 148,
+        "always_guess_commonest": 0.7437185929648241,
+        "accuracy": 0.7587939698492462,
+        "sensitivity": 0.8581081081081081,
+        "specificity": 0.47058823529411764,
+        "auc": 0.7333068362480127
+      }
+    }
+  }
+}

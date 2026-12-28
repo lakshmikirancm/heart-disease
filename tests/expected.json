@@ -1,0 +1,4547 @@
+[
+  {
+    "patient": {
+      "age": 63.0,
+      "trestbps": 145.0,
+      "chol": 233.0,
+      "thalach": 150.0,
+      "oldpeak": 2.3,
+      "sex": 1.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "cp": 1.0,
+      "restecg": 2.0
+    },
+    "risk": 0.5529033627767401
+  },
+  {
+    "patient": {
+      "age": 67.0,
+      "trestbps": 160.0,
+      "chol": 286.0,
+      "thalach": 108.0,
+      "oldpeak": 1.5,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.9799527381679874
+  },
+  {
+    "patient": {
+      "age": 67.0,
+      "trestbps": 120.0,
+      "chol": 229.0,
+      "thalach": 129.0,
+      "oldpeak": 2.6,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.9628231808452441
+  },
+  {
+    "patient": {
+      "age": 37.0,
+      "trestbps": 130.0,
+      "chol": 250.0,
+      "thalach": 187.0,
+      "oldpeak": 3.5,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.3072575747546223
+  },
+  {
+    "patient": {
+      "age": 41.0,
+      "trestbps": 130.0,
+      "chol": 204.0,
+      "thalach": 172.0,
+      "oldpeak": 1.4,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 2.0
+    },
+    "risk": 0.06955171785846119
+  },
+  {
+    "patient": {
+      "age": 56.0,
+      "trestbps": 120.0,
+      "chol": 236.0,
+      "thalach": 178.0,
+      "oldpeak": 0.8,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 0.0
+    },
+    "risk": 0.1714788655066911
+  },
+  {
+    "patient": {
+      "age": 62.0,
+      "trestbps": 140.0,
+      "chol": 268.0,
+      "thalach": 160.0,
+      "oldpeak": 3.6,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.7615537145178506
+  },
+  {
+    "patient": {
+      "age": 57.0,
+      "trestbps": 120.0,
+      "chol": 354.0,
+      "thalach": 163.0,
+      "oldpeak": 0.6,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.42459942755746105
+  },
+  {
+    "patient": {
+      "age": 63.0,
+      "trestbps": 130.0,
+      "chol": 254.0,
+      "thalach": 147.0,
+      "oldpeak": 1.4,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.8332174604776772
+  },
+  {
+    "patient": {
+      "age": 53.0,
+      "trestbps": 140.0,
+      "chol": 203.0,
+      "thalach": 155.0,
+      "oldpeak": 3.1,
+      "sex": 1.0,
+      "fbs": 1.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.9485363922375128
+  },
+  {
+    "patient": {
+      "age": 57.0,
+      "trestbps": 140.0,
+      "chol": 192.0,
+      "thalach": 148.0,
+      "oldpeak": 0.4,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.595832333912974
+  },
+  {
+    "patient": {
+      "age": 56.0,
+      "trestbps": 140.0,
+      "chol": 294.0,
+      "thalach": 153.0,
+      "oldpeak": 1.3,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 2.0
+    },
+    "risk": 0.1935052892307717
+  },
+  {
+    "patient": {
+      "age": 56.0,
+      "trestbps": 130.0,
+      "chol": 256.0,
+      "thalach": 142.0,
+      "oldpeak": 0.6,
+      "sex": 1.0,
+      "fbs": 1.0,
+      "exang": 1.0,
+      "cp": 3.0,
+      "restecg": 2.0
+    },
+    "risk": 0.5320424425804431
+  },
+  {
+    "patient": {
+      "age": 44.0,
+      "trestbps": 120.0,
+      "chol": 263.0,
+      "thalach": 173.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 0.0
+    },
+    "risk": 0.11215978533881572
+  },
+  {
+    "patient": {
+      "age": 52.0,
+      "trestbps": 172.0,
+      "chol": 199.0,
+      "thalach": 162.0,
+      "oldpeak": 0.5,
+      "sex": 1.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.23023166535081097
+  },
+  {
+    "patient": {
+      "age": 57.0,
+      "trestbps": 150.0,
+      "chol": 168.0,
+      "thalach": 174.0,
+      "oldpeak": 1.6,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.2291975487046873
+  },
+  {
+    "patient": {
+      "age": 48.0,
+      "trestbps": 110.0,
+      "chol": 229.0,
+      "thalach": 168.0,
+      "oldpeak": 1.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 0.0
+    },
+    "risk": 0.16828167532807398
+  },
+  {
+    "patient": {
+      "age": 54.0,
+      "trestbps": 140.0,
+      "chol": 239.0,
+      "thalach": 160.0,
+      "oldpeak": 1.2,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.6699686159894911
+  },
+  {
+    "patient": {
+      "age": 48.0,
+      "trestbps": 130.0,
+      "chol": 275.0,
+      "thalach": 139.0,
+      "oldpeak": 0.2,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.05128595728914993
+  },
+  {
+    "patient": {
+      "age": 49.0,
+      "trestbps": 130.0,
+      "chol": 266.0,
+      "thalach": 171.0,
+      "oldpeak": 0.6,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 0.0
+    },
+    "risk": 0.19397143363619843
+  },
+  {
+    "patient": {
+      "age": 64.0,
+      "trestbps": 110.0,
+      "chol": 211.0,
+      "thalach": 144.0,
+      "oldpeak": 1.8,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 1.0,
+      "restecg": 2.0
+    },
+    "risk": 0.54944626880099
+  },
+  {
+    "patient": {
+      "age": 58.0,
+      "trestbps": 150.0,
+      "chol": 283.0,
+      "thalach": 162.0,
+      "oldpeak": 1.0,
+      "sex": 0.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "cp": 1.0,
+      "restecg": 2.0
+    },
+    "risk": 0.10000343655819931
+  },
+  {
+    "patient": {
+      "age": 58.0,
+      "trestbps": 120.0,
+      "chol": 284.0,
+      "thalach": 160.0,
+      "oldpeak": 1.8,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 2.0
+    },
+    "risk": 0.5020260493777812
+  },
+  {
+    "patient": {
+      "age": 58.0,
+      "trestbps": 132.0,
+      "chol": 224.0,
+      "thalach": 173.0,
+      "oldpeak": 3.2,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 2.0
+    },
+    "risk": 0.5242512889419009
+  },
+  {
+    "patient": {
+      "age": 60.0,
+      "trestbps": 130.0,
+      "chol": 206.0,
+      "thalach": 132.0,
+      "oldpeak": 2.4,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.9518872097294881
+  },
+  {
+    "patient": {
+      "age": 50.0,
+      "trestbps": 120.0,
+      "chol": 219.0,
+      "thalach": 158.0,
+      "oldpeak": 1.6,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.054386098375654314
+  },
+  {
+    "patient": {
+      "age": 58.0,
+      "trestbps": 120.0,
+      "chol": 340.0,
+      "thalach": 172.0,
+      "oldpeak": 0.0,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.032334139612435836
+  },
+  {
+    "patient": {
+      "age": 66.0,
+      "trestbps": 150.0,
+      "chol": 226.0,
+      "thalach": 114.0,
+      "oldpeak": 2.6,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 1.0,
+      "restecg": 0.0
+    },
+    "risk": 0.312445628531277
+  },
+  {
+    "patient": {
+      "age": 43.0,
+      "trestbps": 150.0,
+      "chol": 247.0,
+      "thalach": 171.0,
+      "oldpeak": 1.5,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.6432049743491262
+  },
+  {
+    "patient": {
+      "age": 40.0,
+      "trestbps": 110.0,
+      "chol": 167.0,
+      "thalach": 114.0,
+      "oldpeak": 2.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.9058061916320036
+  },
+  {
+    "patient": {
+      "age": 69.0,
+      "trestbps": 140.0,
+      "chol": 239.0,
+      "thalach": 151.0,
+      "oldpeak": 1.8,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 1.0,
+      "restecg": 0.0
+    },
+    "risk": 0.11440888647654453
+  },
+  {
+    "patient": {
+      "age": 60.0,
+      "trestbps": 117.0,
+      "chol": 230.0,
+      "thalach": 160.0,
+      "oldpeak": 1.4,
+      "sex": 1.0,
+      "fbs": 1.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.7961366758147029
+  },
+  {
+    "patient": {
+      "age": 64.0,
+      "trestbps": 140.0,
+      "chol": 335.0,
+      "thalach": 158.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.24758249098772003
+  },
+  {
+    "patient": {
+      "age": 59.0,
+      "trestbps": 135.0,
+      "chol": 234.0,
+      "thalach": 161.0,
+      "oldpeak": 0.5,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.5761885678281763
+  },
+  {
+    "patient": {
+      "age": 44.0,
+      "trestbps": 130.0,
+      "chol": 233.0,
+      "thalach": 179.0,
+      "oldpeak": 0.4,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.1748125357782402
+  },
+  {
+    "patient": {
+      "age": 42.0,
+      "trestbps": 140.0,
+      "chol": 226.0,
+      "thalach": 178.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.3425377939234539
+  },
+  {
+    "patient": {
+      "age": 43.0,
+      "trestbps": 120.0,
+      "chol": 177.0,
+      "thalach": 120.0,
+      "oldpeak": 2.5,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.9351597767644492
+  },
+  {
+    "patient": {
+      "age": 57.0,
+      "trestbps": 150.0,
+      "chol": 276.0,
+      "thalach": 112.0,
+      "oldpeak": 0.6,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.947841693434798
+  },
+  {
+    "patient": {
+      "age": 55.0,
+      "trestbps": 132.0,
+      "chol": 353.0,
+      "thalach": 132.0,
+      "oldpeak": 1.2,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.9172362734347084
+  },
+  {
+    "patient": {
+      "age": 61.0,
+      "trestbps": 150.0,
+      "chol": 243.0,
+      "thalach": 137.0,
+      "oldpeak": 1.0,
+      "sex": 1.0,
+      "fbs": 1.0,
+      "exang": 1.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.5978028659195324
+  },
+  {
+    "patient": {
+      "age": 65.0,
+      "trestbps": 150.0,
+      "chol": 225.0,
+      "thalach": 114.0,
+      "oldpeak": 1.0,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.6695379612037067
+  },
+  {
+    "patient": {
+      "age": 40.0,
+      "trestbps": 140.0,
+      "chol": 199.0,
+      "thalach": 178.0,
+      "oldpeak": 1.4,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 1.0,
+      "restecg": 0.0
+    },
+    "risk": 0.21918505799357432
+  },
+  {
+    "patient": {
+      "age": 71.0,
+      "trestbps": 160.0,
+      "chol": 302.0,
+      "thalach": 162.0,
+      "oldpeak": 0.4,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 0.0
+    },
+    "risk": 0.13152980966180663
+  },
+  {
+    "patient": {
+      "age": 59.0,
+      "trestbps": 150.0,
+      "chol": 212.0,
+      "thalach": 157.0,
+      "oldpeak": 1.6,
+      "sex": 1.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.35309343347347844
+  },
+  {
+    "patient": {
+      "age": 61.0,
+      "trestbps": 130.0,
+      "chol": 330.0,
+      "thalach": 169.0,
+      "oldpeak": 0.0,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.27419088698529726
+  },
+  {
+    "patient": {
+      "age": 58.0,
+      "trestbps": 112.0,
+      "chol": 230.0,
+      "thalach": 165.0,
+      "oldpeak": 2.5,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 2.0
+    },
+    "risk": 0.40182404412247824
+  },
+  {
+    "patient": {
+      "age": 51.0,
+      "trestbps": 110.0,
+      "chol": 175.0,
+      "thalach": 123.0,
+      "oldpeak": 0.6,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.19928632701320914
+  },
+  {
+    "patient": {
+      "age": 50.0,
+      "trestbps": 150.0,
+      "chol": 243.0,
+      "thalach": 128.0,
+      "oldpeak": 2.6,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.9342811052963678
+  },
+  {
+    "patient": {
+      "age": 65.0,
+      "trestbps": 140.0,
+      "chol": 417.0,
+      "thalach": 157.0,
+      "oldpeak": 0.8,
+      "sex": 0.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 2.0
+    },
+    "risk": 0.191133371206702
+  },
+  {
+    "patient": {
+      "age": 53.0,
+      "trestbps": 130.0,
+      "chol": 197.0,
+      "thalach": 152.0,
+      "oldpeak": 1.2,
+      "sex": 1.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 2.0
+    },
+    "risk": 0.31093501122947464
+  },
+  {
+    "patient": {
+      "age": 41.0,
+      "trestbps": 105.0,
+      "chol": 198.0,
+      "thalach": 168.0,
+      "oldpeak": 0.0,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 0.0
+    },
+    "risk": 0.016347779139338072
+  },
+  {
+    "patient": {
+      "age": 65.0,
+      "trestbps": 120.0,
+      "chol": 177.0,
+      "thalach": 140.0,
+      "oldpeak": 0.4,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.5924465005294823
+  },
+  {
+    "patient": {
+      "age": 44.0,
+      "trestbps": 112.0,
+      "chol": 290.0,
+      "thalach": 153.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.5421566805503941
+  },
+  {
+    "patient": {
+      "age": 44.0,
+      "trestbps": 130.0,
+      "chol": 219.0,
+      "thalach": 188.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 2.0
+    },
+    "risk": 0.11906572834942311
+  },
+  {
+    "patient": {
+      "age": 60.0,
+      "trestbps": 130.0,
+      "chol": 253.0,
+      "thalach": 144.0,
+      "oldpeak": 1.4,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.8750980250073213
+  },
+  {
+    "patient": {
+      "age": 54.0,
+      "trestbps": 124.0,
+      "chol": 266.0,
+      "thalach": 109.0,
+      "oldpeak": 2.2,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.9669869279279393
+  },
+  {
+    "patient": {
+      "age": 50.0,
+      "trestbps": 140.0,
+      "chol": 233.0,
+      "thalach": 163.0,
+      "oldpeak": 0.6,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.17047065695243055
+  },
+  {
+    "patient": {
+      "age": 41.0,
+      "trestbps": 110.0,
+      "chol": 172.0,
+      "thalach": 158.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.3782482721403609
+  },
+  {
+    "patient": {
+      "age": 54.0,
+      "trestbps": 125.0,
+      "chol": 273.0,
+      "thalach": 152.0,
+      "oldpeak": 0.5,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 2.0
+    },
+    "risk": 0.27422754547929495
+  },
+  {
+    "patient": {
+      "age": 51.0,
+      "trestbps": 125.0,
+      "chol": 213.0,
+      "thalach": 125.0,
+      "oldpeak": 1.4,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 1.0,
+      "restecg": 2.0
+    },
+    "risk": 0.5800850375101989
+  },
+  {
+    "patient": {
+      "age": 51.0,
+      "trestbps": 130.0,
+      "chol": 305.0,
+      "thalach": 142.0,
+      "oldpeak": 1.2,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.5741339494945212
+  },
+  {
+    "patient": {
+      "age": 46.0,
+      "trestbps": 142.0,
+      "chol": 177.0,
+      "thalach": 160.0,
+      "oldpeak": 1.4,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 3.0,
+      "restecg": 2.0
+    },
+    "risk": 0.14485457741205313
+  },
+  {
+    "patient": {
+      "age": 58.0,
+      "trestbps": 128.0,
+      "chol": 216.0,
+      "thalach": 131.0,
+      "oldpeak": 2.2,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.9458904650826062
+  },
+  {
+    "patient": {
+      "age": 54.0,
+      "trestbps": 135.0,
+      "chol": 304.0,
+      "thalach": 170.0,
+      "oldpeak": 0.0,
+      "sex": 0.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.03450582522379142
+  },
+  {
+    "patient": {
+      "age": 54.0,
+      "trestbps": 120.0,
+      "chol": 188.0,
+      "thalach": 113.0,
+      "oldpeak": 1.4,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.7878547687106858
+  },
+  {
+    "patient": {
+      "age": 60.0,
+      "trestbps": 145.0,
+      "chol": 282.0,
+      "thalach": 142.0,
+      "oldpeak": 2.8,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.9712767469742499
+  },
+  {
+    "patient": {
+      "age": 60.0,
+      "trestbps": 140.0,
+      "chol": 185.0,
+      "thalach": 155.0,
+      "oldpeak": 3.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 2.0
+    },
+    "risk": 0.5909978009627357
+  },
+  {
+    "patient": {
+      "age": 54.0,
+      "trestbps": 150.0,
+      "chol": 232.0,
+      "thalach": 165.0,
+      "oldpeak": 1.6,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 2.0
+    },
+    "risk": 0.39558449899972575
+  },
+  {
+    "patient": {
+      "age": 59.0,
+      "trestbps": 170.0,
+      "chol": 326.0,
+      "thalach": 140.0,
+      "oldpeak": 3.4,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.9881065808327972
+  },
+  {
+    "patient": {
+      "age": 46.0,
+      "trestbps": 150.0,
+      "chol": 231.0,
+      "thalach": 147.0,
+      "oldpeak": 3.6,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.6208748691799357
+  },
+  {
+    "patient": {
+      "age": 65.0,
+      "trestbps": 155.0,
+      "chol": 269.0,
+      "thalach": 148.0,
+      "oldpeak": 0.8,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.1126564638619256
+  },
+  {
+    "patient": {
+      "age": 67.0,
+      "trestbps": 125.0,
+      "chol": 254.0,
+      "thalach": 163.0,
+      "oldpeak": 0.2,
+      "sex": 1.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.5580275178840048
+  },
+  {
+    "patient": {
+      "age": 62.0,
+      "trestbps": 120.0,
+      "chol": 267.0,
+      "thalach": 99.0,
+      "oldpeak": 1.8,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.9555599419091645
+  },
+  {
+    "patient": {
+      "age": 65.0,
+      "trestbps": 110.0,
+      "chol": 248.0,
+      "thalach": 158.0,
+      "oldpeak": 0.6,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.6578114276018341
+  },
+  {
+    "patient": {
+      "age": 44.0,
+      "trestbps": 110.0,
+      "chol": 197.0,
+      "thalach": 177.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.32455913570009354
+  },
+  {
+    "patient": {
+      "age": 65.0,
+      "trestbps": 160.0,
+      "chol": 360.0,
+      "thalach": 151.0,
+      "oldpeak": 0.8,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 2.0
+    },
+    "risk": 0.2171086465789795
+  },
+  {
+    "patient": {
+      "age": 60.0,
+      "trestbps": 125.0,
+      "chol": 258.0,
+      "thalach": 141.0,
+      "oldpeak": 2.8,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.9590461676489045
+  },
+  {
+    "patient": {
+      "age": 51.0,
+      "trestbps": 140.0,
+      "chol": 308.0,
+      "thalach": 142.0,
+      "oldpeak": 1.5,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 2.0
+    },
+    "risk": 0.1826856009703111
+  },
+  {
+    "patient": {
+      "age": 48.0,
+      "trestbps": 130.0,
+      "chol": 245.0,
+      "thalach": 180.0,
+      "oldpeak": 0.2,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 2.0
+    },
+    "risk": 0.17762861980640093
+  },
+  {
+    "patient": {
+      "age": 58.0,
+      "trestbps": 150.0,
+      "chol": 270.0,
+      "thalach": 111.0,
+      "oldpeak": 0.8,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.9539495710906316
+  },
+  {
+    "patient": {
+      "age": 45.0,
+      "trestbps": 104.0,
+      "chol": 208.0,
+      "thalach": 148.0,
+      "oldpeak": 3.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.9082726185296747
+  },
+  {
+    "patient": {
+      "age": 53.0,
+      "trestbps": 130.0,
+      "chol": 264.0,
+      "thalach": 143.0,
+      "oldpeak": 0.4,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.3463974606565275
+  },
+  {
+    "patient": {
+      "age": 39.0,
+      "trestbps": 140.0,
+      "chol": 321.0,
+      "thalach": 182.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 2.0
+    },
+    "risk": 0.1425628832826518
+  },
+  {
+    "patient": {
+      "age": 68.0,
+      "trestbps": 180.0,
+      "chol": 274.0,
+      "thalach": 150.0,
+      "oldpeak": 1.6,
+      "sex": 1.0,
+      "fbs": 1.0,
+      "exang": 1.0,
+      "cp": 3.0,
+      "restecg": 2.0
+    },
+    "risk": 0.8296316688444634
+  },
+  {
+    "patient": {
+      "age": 52.0,
+      "trestbps": 120.0,
+      "chol": 325.0,
+      "thalach": 172.0,
+      "oldpeak": 0.2,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 0.0
+    },
+    "risk": 0.17960463084834438
+  },
+  {
+    "patient": {
+      "age": 44.0,
+      "trestbps": 140.0,
+      "chol": 235.0,
+      "thalach": 180.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 2.0
+    },
+    "risk": 0.12064599221329757
+  },
+  {
+    "patient": {
+      "age": 47.0,
+      "trestbps": 138.0,
+      "chol": 257.0,
+      "thalach": 156.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 2.0
+    },
+    "risk": 0.20416783426494348
+  },
+  {
+    "patient": {
+      "age": 53.0,
+      "trestbps": 128.0,
+      "chol": 216.0,
+      "thalach": 115.0,
+      "oldpeak": 0.0,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 2.0
+    },
+    "risk": 0.09344539399548374
+  },
+  {
+    "patient": {
+      "age": 53.0,
+      "trestbps": 138.0,
+      "chol": 234.0,
+      "thalach": 160.0,
+      "oldpeak": 0.0,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.22823130859877117
+  },
+  {
+    "patient": {
+      "age": 51.0,
+      "trestbps": 130.0,
+      "chol": 256.0,
+      "thalach": 149.0,
+      "oldpeak": 0.5,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 2.0
+    },
+    "risk": 0.07175352370912232
+  },
+  {
+    "patient": {
+      "age": 66.0,
+      "trestbps": 120.0,
+      "chol": 302.0,
+      "thalach": 151.0,
+      "oldpeak": 0.4,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.7446252415294009
+  },
+  {
+    "patient": {
+      "age": 62.0,
+      "trestbps": 160.0,
+      "chol": 164.0,
+      "thalach": 145.0,
+      "oldpeak": 6.2,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.9436770321175363
+  },
+  {
+    "patient": {
+      "age": 62.0,
+      "trestbps": 130.0,
+      "chol": 231.0,
+      "thalach": 146.0,
+      "oldpeak": 1.8,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.38951708891416875
+  },
+  {
+    "patient": {
+      "age": 44.0,
+      "trestbps": 108.0,
+      "chol": 141.0,
+      "thalach": 175.0,
+      "oldpeak": 0.6,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.012273897577697137
+  },
+  {
+    "patient": {
+      "age": 63.0,
+      "trestbps": 135.0,
+      "chol": 252.0,
+      "thalach": 172.0,
+      "oldpeak": 0.0,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 2.0
+    },
+    "risk": 0.04695020548646376
+  },
+  {
+    "patient": {
+      "age": 52.0,
+      "trestbps": 128.0,
+      "chol": 255.0,
+      "thalach": 161.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.6481270115352458
+  },
+  {
+    "patient": {
+      "age": 59.0,
+      "trestbps": 110.0,
+      "chol": 239.0,
+      "thalach": 142.0,
+      "oldpeak": 1.2,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.8717572021220842
+  },
+  {
+    "patient": {
+      "age": 60.0,
+      "trestbps": 150.0,
+      "chol": 258.0,
+      "thalach": 157.0,
+      "oldpeak": 2.6,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.6740350212300933
+  },
+  {
+    "patient": {
+      "age": 52.0,
+      "trestbps": 134.0,
+      "chol": 201.0,
+      "thalach": 158.0,
+      "oldpeak": 0.8,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 0.0
+    },
+    "risk": 0.23614317414397143
+  },
+  {
+    "patient": {
+      "age": 48.0,
+      "trestbps": 122.0,
+      "chol": 222.0,
+      "thalach": 186.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.36320220682564563
+  },
+  {
+    "patient": {
+      "age": 45.0,
+      "trestbps": 115.0,
+      "chol": 260.0,
+      "thalach": 185.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.3643465863915074
+  },
+  {
+    "patient": {
+      "age": 34.0,
+      "trestbps": 118.0,
+      "chol": 182.0,
+      "thalach": 174.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 1.0,
+      "restecg": 2.0
+    },
+    "risk": 0.055487818721988116
+  },
+  {
+    "patient": {
+      "age": 57.0,
+      "trestbps": 128.0,
+      "chol": 303.0,
+      "thalach": 159.0,
+      "oldpeak": 0.0,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.27187123039808936
+  },
+  {
+    "patient": {
+      "age": 71.0,
+      "trestbps": 110.0,
+      "chol": 265.0,
+      "thalach": 130.0,
+      "oldpeak": 0.0,
+      "sex": 0.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 2.0
+    },
+    "risk": 0.09624600716221234
+  },
+  {
+    "patient": {
+      "age": 49.0,
+      "trestbps": 120.0,
+      "chol": 188.0,
+      "thalach": 139.0,
+      "oldpeak": 2.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.3133761108197396
+  },
+  {
+    "patient": {
+      "age": 54.0,
+      "trestbps": 108.0,
+      "chol": 309.0,
+      "thalach": 156.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 0.0
+    },
+    "risk": 0.18359905190437045
+  },
+  {
+    "patient": {
+      "age": 59.0,
+      "trestbps": 140.0,
+      "chol": 177.0,
+      "thalach": 162.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.6470298609719067
+  },
+  {
+    "patient": {
+      "age": 57.0,
+      "trestbps": 128.0,
+      "chol": 229.0,
+      "thalach": 150.0,
+      "oldpeak": 0.4,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 2.0
+    },
+    "risk": 0.25848327560752843
+  },
+  {
+    "patient": {
+      "age": 61.0,
+      "trestbps": 120.0,
+      "chol": 260.0,
+      "thalach": 140.0,
+      "oldpeak": 3.6,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.959681059438645
+  },
+  {
+    "patient": {
+      "age": 39.0,
+      "trestbps": 118.0,
+      "chol": 219.0,
+      "thalach": 140.0,
+      "oldpeak": 1.2,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.6001527874783203
+  },
+  {
+    "patient": {
+      "age": 61.0,
+      "trestbps": 145.0,
+      "chol": 307.0,
+      "thalach": 146.0,
+      "oldpeak": 1.0,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.7218982078356853
+  },
+  {
+    "patient": {
+      "age": 56.0,
+      "trestbps": 125.0,
+      "chol": 249.0,
+      "thalach": 144.0,
+      "oldpeak": 1.2,
+      "sex": 1.0,
+      "fbs": 1.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.8912417290940031
+  },
+  {
+    "patient": {
+      "age": 52.0,
+      "trestbps": 118.0,
+      "chol": 186.0,
+      "thalach": 190.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 1.0,
+      "restecg": 2.0
+    },
+    "risk": 0.05893460538092076
+  },
+  {
+    "patient": {
+      "age": 43.0,
+      "trestbps": 132.0,
+      "chol": 341.0,
+      "thalach": 136.0,
+      "oldpeak": 3.0,
+      "sex": 0.0,
+      "fbs": 1.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.8677697132904669
+  },
+  {
+    "patient": {
+      "age": 62.0,
+      "trestbps": 130.0,
+      "chol": 263.0,
+      "thalach": 97.0,
+      "oldpeak": 1.2,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.22750390503917045
+  },
+  {
+    "patient": {
+      "age": 41.0,
+      "trestbps": 135.0,
+      "chol": 203.0,
+      "thalach": 132.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 0.0
+    },
+    "risk": 0.2159026774369052
+  },
+  {
+    "patient": {
+      "age": 58.0,
+      "trestbps": 140.0,
+      "chol": 211.0,
+      "thalach": 165.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 2.0
+    },
+    "risk": 0.19241245238181012
+  },
+  {
+    "patient": {
+      "age": 35.0,
+      "trestbps": 138.0,
+      "chol": 183.0,
+      "thalach": 182.0,
+      "oldpeak": 1.4,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.13125022082728902
+  },
+  {
+    "patient": {
+      "age": 63.0,
+      "trestbps": 130.0,
+      "chol": 330.0,
+      "thalach": 132.0,
+      "oldpeak": 1.8,
+      "sex": 1.0,
+      "fbs": 1.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.9621828859084937
+  },
+  {
+    "patient": {
+      "age": 65.0,
+      "trestbps": 135.0,
+      "chol": 254.0,
+      "thalach": 127.0,
+      "oldpeak": 2.8,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.9493813978212953
+  },
+  {
+    "patient": {
+      "age": 48.0,
+      "trestbps": 130.0,
+      "chol": 256.0,
+      "thalach": 150.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 1.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.774409690703226
+  },
+  {
+    "patient": {
+      "age": 63.0,
+      "trestbps": 150.0,
+      "chol": 407.0,
+      "thalach": 154.0,
+      "oldpeak": 4.0,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.9029930183250104
+  },
+  {
+    "patient": {
+      "age": 51.0,
+      "trestbps": 100.0,
+      "chol": 222.0,
+      "thalach": 143.0,
+      "oldpeak": 1.2,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.33616943658873627
+  },
+  {
+    "patient": {
+      "age": 55.0,
+      "trestbps": 140.0,
+      "chol": 217.0,
+      "thalach": 111.0,
+      "oldpeak": 5.6,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.9925919424635727
+  },
+  {
+    "patient": {
+      "age": 65.0,
+      "trestbps": 138.0,
+      "chol": 282.0,
+      "thalach": 174.0,
+      "oldpeak": 1.4,
+      "sex": 1.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "cp": 1.0,
+      "restecg": 2.0
+    },
+    "risk": 0.340015697591133
+  },
+  {
+    "patient": {
+      "age": 45.0,
+      "trestbps": 130.0,
+      "chol": 234.0,
+      "thalach": 175.0,
+      "oldpeak": 0.6,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 2.0
+    },
+    "risk": 0.05205496570294079
+  },
+  {
+    "patient": {
+      "age": 56.0,
+      "trestbps": 200.0,
+      "chol": 288.0,
+      "thalach": 133.0,
+      "oldpeak": 4.0,
+      "sex": 0.0,
+      "fbs": 1.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.9726406588430072
+  },
+  {
+    "patient": {
+      "age": 54.0,
+      "trestbps": 110.0,
+      "chol": 239.0,
+      "thalach": 126.0,
+      "oldpeak": 2.8,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.933073953056793
+  },
+  {
+    "patient": {
+      "age": 44.0,
+      "trestbps": 120.0,
+      "chol": 220.0,
+      "thalach": 170.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 0.0
+    },
+    "risk": 0.10189984403534004
+  },
+  {
+    "patient": {
+      "age": 62.0,
+      "trestbps": 124.0,
+      "chol": 209.0,
+      "thalach": 163.0,
+      "oldpeak": 0.0,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.1413668896215147
+  },
+  {
+    "patient": {
+      "age": 54.0,
+      "trestbps": 120.0,
+      "chol": 258.0,
+      "thalach": 147.0,
+      "oldpeak": 0.4,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 2.0
+    },
+    "risk": 0.2578340816240286
+  },
+  {
+    "patient": {
+      "age": 51.0,
+      "trestbps": 94.0,
+      "chol": 227.0,
+      "thalach": 154.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.16056119964661028
+  },
+  {
+    "patient": {
+      "age": 29.0,
+      "trestbps": 130.0,
+      "chol": 204.0,
+      "thalach": 202.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 2.0
+    },
+    "risk": 0.06447568489956487
+  },
+  {
+    "patient": {
+      "age": 51.0,
+      "trestbps": 140.0,
+      "chol": 261.0,
+      "thalach": 186.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.6625177088651146
+  },
+  {
+    "patient": {
+      "age": 43.0,
+      "trestbps": 122.0,
+      "chol": 213.0,
+      "thalach": 165.0,
+      "oldpeak": 0.2,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.01920061160750269
+  },
+  {
+    "patient": {
+      "age": 55.0,
+      "trestbps": 135.0,
+      "chol": 250.0,
+      "thalach": 161.0,
+      "oldpeak": 1.4,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 2.0
+    },
+    "risk": 0.14085153367765532
+  },
+  {
+    "patient": {
+      "age": 70.0,
+      "trestbps": 145.0,
+      "chol": 174.0,
+      "thalach": 125.0,
+      "oldpeak": 2.6,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.9585335273643316
+  },
+  {
+    "patient": {
+      "age": 62.0,
+      "trestbps": 120.0,
+      "chol": 281.0,
+      "thalach": 103.0,
+      "oldpeak": 1.4,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 2.0
+    },
+    "risk": 0.7414941209134991
+  },
+  {
+    "patient": {
+      "age": 35.0,
+      "trestbps": 120.0,
+      "chol": 198.0,
+      "thalach": 130.0,
+      "oldpeak": 1.6,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.8107914030432457
+  },
+  {
+    "patient": {
+      "age": 51.0,
+      "trestbps": 125.0,
+      "chol": 245.0,
+      "thalach": 166.0,
+      "oldpeak": 2.4,
+      "sex": 1.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 2.0
+    },
+    "risk": 0.41555795656707945
+  },
+  {
+    "patient": {
+      "age": 59.0,
+      "trestbps": 140.0,
+      "chol": 221.0,
+      "thalach": 164.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 2.0,
+      "restecg": 0.0
+    },
+    "risk": 0.3363739998845634
+  },
+  {
+    "patient": {
+      "age": 59.0,
+      "trestbps": 170.0,
+      "chol": 288.0,
+      "thalach": 159.0,
+      "oldpeak": 0.2,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 1.0,
+      "restecg": 2.0
+    },
+    "risk": 0.3338132668694735
+  },
+  {
+    "patient": {
+      "age": 52.0,
+      "trestbps": 128.0,
+      "chol": 205.0,
+      "thalach": 184.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 0.0
+    },
+    "risk": 0.09899719026259972
+  },
+  {
+    "patient": {
+      "age": 64.0,
+      "trestbps": 125.0,
+      "chol": 309.0,
+      "thalach": 131.0,
+      "oldpeak": 1.8,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.7104636581612341
+  },
+  {
+    "patient": {
+      "age": 58.0,
+      "trestbps": 105.0,
+      "chol": 240.0,
+      "thalach": 154.0,
+      "oldpeak": 0.6,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 3.0,
+      "restecg": 2.0
+    },
+    "risk": 0.367182807861945
+  },
+  {
+    "patient": {
+      "age": 47.0,
+      "trestbps": 108.0,
+      "chol": 243.0,
+      "thalach": 152.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.10136282781466424
+  },
+  {
+    "patient": {
+      "age": 57.0,
+      "trestbps": 165.0,
+      "chol": 289.0,
+      "thalach": 124.0,
+      "oldpeak": 1.0,
+      "sex": 1.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.9186428280484256
+  },
+  {
+    "patient": {
+      "age": 41.0,
+      "trestbps": 112.0,
+      "chol": 250.0,
+      "thalach": 179.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.057823366434107015
+  },
+  {
+    "patient": {
+      "age": 45.0,
+      "trestbps": 128.0,
+      "chol": 308.0,
+      "thalach": 170.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 2.0
+    },
+    "risk": 0.21779598749126985
+  },
+  {
+    "patient": {
+      "age": 60.0,
+      "trestbps": 102.0,
+      "chol": 318.0,
+      "thalach": 160.0,
+      "oldpeak": 0.0,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.03061292808173012
+  },
+  {
+    "patient": {
+      "age": 52.0,
+      "trestbps": 152.0,
+      "chol": 298.0,
+      "thalach": 178.0,
+      "oldpeak": 1.2,
+      "sex": 1.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "cp": 1.0,
+      "restecg": 0.0
+    },
+    "risk": 0.21778689968962525
+  },
+  {
+    "patient": {
+      "age": 42.0,
+      "trestbps": 102.0,
+      "chol": 265.0,
+      "thalach": 122.0,
+      "oldpeak": 0.6,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.32676595251373836
+  },
+  {
+    "patient": {
+      "age": 67.0,
+      "trestbps": 115.0,
+      "chol": 564.0,
+      "thalach": 160.0,
+      "oldpeak": 1.6,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 2.0
+    },
+    "risk": 0.30350742015285587
+  },
+  {
+    "patient": {
+      "age": 55.0,
+      "trestbps": 160.0,
+      "chol": 289.0,
+      "thalach": 145.0,
+      "oldpeak": 0.8,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.9223565493807321
+  },
+  {
+    "patient": {
+      "age": 64.0,
+      "trestbps": 120.0,
+      "chol": 246.0,
+      "thalach": 96.0,
+      "oldpeak": 2.2,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.9764714509685284
+  },
+  {
+    "patient": {
+      "age": 70.0,
+      "trestbps": 130.0,
+      "chol": 322.0,
+      "thalach": 109.0,
+      "oldpeak": 2.4,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.9673129176768526
+  },
+  {
+    "patient": {
+      "age": 51.0,
+      "trestbps": 140.0,
+      "chol": 299.0,
+      "thalach": 173.0,
+      "oldpeak": 1.6,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.830213084590506
+  },
+  {
+    "patient": {
+      "age": 58.0,
+      "trestbps": 125.0,
+      "chol": 300.0,
+      "thalach": 171.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.5793287160371027
+  },
+  {
+    "patient": {
+      "age": 60.0,
+      "trestbps": 140.0,
+      "chol": 293.0,
+      "thalach": 170.0,
+      "oldpeak": 1.2,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.7773676392607904
+  },
+  {
+    "patient": {
+      "age": 68.0,
+      "trestbps": 118.0,
+      "chol": 277.0,
+      "thalach": 151.0,
+      "oldpeak": 1.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.29533145455355664
+  },
+  {
+    "patient": {
+      "age": 46.0,
+      "trestbps": 101.0,
+      "chol": 197.0,
+      "thalach": 156.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 0.0
+    },
+    "risk": 0.10191882258526144
+  },
+  {
+    "patient": {
+      "age": 77.0,
+      "trestbps": 125.0,
+      "chol": 304.0,
+      "thalach": 162.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.8434022820702841
+  },
+  {
+    "patient": {
+      "age": 54.0,
+      "trestbps": 110.0,
+      "chol": 214.0,
+      "thalach": 158.0,
+      "oldpeak": 1.6,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.050362251529421975
+  },
+  {
+    "patient": {
+      "age": 58.0,
+      "trestbps": 100.0,
+      "chol": 248.0,
+      "thalach": 122.0,
+      "oldpeak": 1.0,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.43700299476999893
+  },
+  {
+    "patient": {
+      "age": 48.0,
+      "trestbps": 124.0,
+      "chol": 255.0,
+      "thalach": 175.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.08880335977429825
+  },
+  {
+    "patient": {
+      "age": 57.0,
+      "trestbps": 132.0,
+      "chol": 207.0,
+      "thalach": 168.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.6080012079489107
+  },
+  {
+    "patient": {
+      "age": 52.0,
+      "trestbps": 138.0,
+      "chol": 223.0,
+      "thalach": 169.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.11186591385097973
+  },
+  {
+    "patient": {
+      "age": 54.0,
+      "trestbps": 132.0,
+      "chol": 288.0,
+      "thalach": 159.0,
+      "oldpeak": 0.0,
+      "sex": 0.0,
+      "fbs": 1.0,
+      "exang": 1.0,
+      "cp": 2.0,
+      "restecg": 2.0
+    },
+    "risk": 0.15695661606296435
+  },
+  {
+    "patient": {
+      "age": 35.0,
+      "trestbps": 126.0,
+      "chol": 282.0,
+      "thalach": 156.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.6986907958359733
+  },
+  {
+    "patient": {
+      "age": 45.0,
+      "trestbps": 112.0,
+      "chol": 160.0,
+      "thalach": 138.0,
+      "oldpeak": 0.0,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 0.0
+    },
+    "risk": 0.03137755872365892
+  },
+  {
+    "patient": {
+      "age": 70.0,
+      "trestbps": 160.0,
+      "chol": 269.0,
+      "thalach": 112.0,
+      "oldpeak": 2.9,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.9166483587413076
+  },
+  {
+    "patient": {
+      "age": 53.0,
+      "trestbps": 142.0,
+      "chol": 226.0,
+      "thalach": 111.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.8986973696116394
+  },
+  {
+    "patient": {
+      "age": 59.0,
+      "trestbps": 174.0,
+      "chol": 249.0,
+      "thalach": 143.0,
+      "oldpeak": 0.0,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.5491535775959184
+  },
+  {
+    "patient": {
+      "age": 62.0,
+      "trestbps": 140.0,
+      "chol": 394.0,
+      "thalach": 157.0,
+      "oldpeak": 1.2,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.5925824676313362
+  },
+  {
+    "patient": {
+      "age": 64.0,
+      "trestbps": 145.0,
+      "chol": 212.0,
+      "thalach": 132.0,
+      "oldpeak": 2.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.9117898608851778
+  },
+  {
+    "patient": {
+      "age": 57.0,
+      "trestbps": 152.0,
+      "chol": 274.0,
+      "thalach": 88.0,
+      "oldpeak": 1.2,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.9661781949622544
+  },
+  {
+    "patient": {
+      "age": 52.0,
+      "trestbps": 108.0,
+      "chol": 233.0,
+      "thalach": 147.0,
+      "oldpeak": 0.1,
+      "sex": 1.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.46514948739191286
+  },
+  {
+    "patient": {
+      "age": 56.0,
+      "trestbps": 132.0,
+      "chol": 184.0,
+      "thalach": 105.0,
+      "oldpeak": 2.1,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.962314683570915
+  },
+  {
+    "patient": {
+      "age": 43.0,
+      "trestbps": 130.0,
+      "chol": 315.0,
+      "thalach": 162.0,
+      "oldpeak": 1.9,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.3096780793542271
+  },
+  {
+    "patient": {
+      "age": 53.0,
+      "trestbps": 130.0,
+      "chol": 246.0,
+      "thalach": 173.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 2.0
+    },
+    "risk": 0.15225470736808355
+  },
+  {
+    "patient": {
+      "age": 48.0,
+      "trestbps": 124.0,
+      "chol": 274.0,
+      "thalach": 166.0,
+      "oldpeak": 0.5,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.5926583869804889
+  },
+  {
+    "patient": {
+      "age": 56.0,
+      "trestbps": 134.0,
+      "chol": 409.0,
+      "thalach": 150.0,
+      "oldpeak": 1.9,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.8193602182645382
+  },
+  {
+    "patient": {
+      "age": 42.0,
+      "trestbps": 148.0,
+      "chol": 244.0,
+      "thalach": 178.0,
+      "oldpeak": 0.8,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 1.0,
+      "restecg": 2.0
+    },
+    "risk": 0.16624255147394598
+  },
+  {
+    "patient": {
+      "age": 59.0,
+      "trestbps": 178.0,
+      "chol": 270.0,
+      "thalach": 145.0,
+      "oldpeak": 4.2,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 1.0,
+      "restecg": 2.0
+    },
+    "risk": 0.8695786259993362
+  },
+  {
+    "patient": {
+      "age": 60.0,
+      "trestbps": 158.0,
+      "chol": 305.0,
+      "thalach": 161.0,
+      "oldpeak": 0.0,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.37395751492742574
+  },
+  {
+    "patient": {
+      "age": 63.0,
+      "trestbps": 140.0,
+      "chol": 195.0,
+      "thalach": 179.0,
+      "oldpeak": 0.0,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 0.0
+    },
+    "risk": 0.03365382897566042
+  },
+  {
+    "patient": {
+      "age": 42.0,
+      "trestbps": 120.0,
+      "chol": 240.0,
+      "thalach": 194.0,
+      "oldpeak": 0.8,
+      "sex": 1.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.07420509124183941
+  },
+  {
+    "patient": {
+      "age": 66.0,
+      "trestbps": 160.0,
+      "chol": 246.0,
+      "thalach": 120.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 2.0,
+      "restecg": 0.0
+    },
+    "risk": 0.687025105113791
+  },
+  {
+    "patient": {
+      "age": 54.0,
+      "trestbps": 192.0,
+      "chol": 283.0,
+      "thalach": 195.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 2.0
+    },
+    "risk": 0.3160289742305494
+  },
+  {
+    "patient": {
+      "age": 69.0,
+      "trestbps": 140.0,
+      "chol": 254.0,
+      "thalach": 146.0,
+      "oldpeak": 2.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 2.0
+    },
+    "risk": 0.6131418788204013
+  },
+  {
+    "patient": {
+      "age": 50.0,
+      "trestbps": 129.0,
+      "chol": 196.0,
+      "thalach": 163.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.09730920914148676
+  },
+  {
+    "patient": {
+      "age": 51.0,
+      "trestbps": 140.0,
+      "chol": 298.0,
+      "thalach": 122.0,
+      "oldpeak": 4.2,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.9839449356116123
+  },
+  {
+    "patient": {
+      "age": 43.0,
+      "trestbps": 132.0,
+      "chol": 247.0,
+      "thalach": 143.0,
+      "oldpeak": 0.1,
+      "sex": 1.0,
+      "fbs": 1.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.7897734782681627
+  },
+  {
+    "patient": {
+      "age": 62.0,
+      "trestbps": 138.0,
+      "chol": 294.0,
+      "thalach": 106.0,
+      "oldpeak": 1.9,
+      "sex": 0.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.738163904207886
+  },
+  {
+    "patient": {
+      "age": 68.0,
+      "trestbps": 120.0,
+      "chol": 211.0,
+      "thalach": 115.0,
+      "oldpeak": 1.5,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 2.0
+    },
+    "risk": 0.223349068644201
+  },
+  {
+    "patient": {
+      "age": 67.0,
+      "trestbps": 100.0,
+      "chol": 299.0,
+      "thalach": 125.0,
+      "oldpeak": 0.9,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.9142622755009809
+  },
+  {
+    "patient": {
+      "age": 69.0,
+      "trestbps": 160.0,
+      "chol": 234.0,
+      "thalach": 131.0,
+      "oldpeak": 0.1,
+      "sex": 1.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "cp": 1.0,
+      "restecg": 2.0
+    },
+    "risk": 0.432128995716738
+  },
+  {
+    "patient": {
+      "age": 45.0,
+      "trestbps": 138.0,
+      "chol": 236.0,
+      "thalach": 152.0,
+      "oldpeak": 0.2,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.41406162438989064
+  },
+  {
+    "patient": {
+      "age": 50.0,
+      "trestbps": 120.0,
+      "chol": 244.0,
+      "thalach": 162.0,
+      "oldpeak": 1.1,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 0.0
+    },
+    "risk": 0.059603146565013344
+  },
+  {
+    "patient": {
+      "age": 59.0,
+      "trestbps": 160.0,
+      "chol": 273.0,
+      "thalach": 125.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 1.0,
+      "restecg": 2.0
+    },
+    "risk": 0.4266603850192439
+  },
+  {
+    "patient": {
+      "age": 50.0,
+      "trestbps": 110.0,
+      "chol": 254.0,
+      "thalach": 159.0,
+      "oldpeak": 0.0,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.16900775649765676
+  },
+  {
+    "patient": {
+      "age": 64.0,
+      "trestbps": 180.0,
+      "chol": 325.0,
+      "thalach": 154.0,
+      "oldpeak": 0.0,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.6135212357614944
+  },
+  {
+    "patient": {
+      "age": 57.0,
+      "trestbps": 150.0,
+      "chol": 126.0,
+      "thalach": 173.0,
+      "oldpeak": 0.2,
+      "sex": 1.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.10794726626332371
+  },
+  {
+    "patient": {
+      "age": 64.0,
+      "trestbps": 140.0,
+      "chol": 313.0,
+      "thalach": 133.0,
+      "oldpeak": 0.2,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.10404742279662295
+  },
+  {
+    "patient": {
+      "age": 43.0,
+      "trestbps": 110.0,
+      "chol": 211.0,
+      "thalach": 161.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.3158195794716899
+  },
+  {
+    "patient": {
+      "age": 45.0,
+      "trestbps": 142.0,
+      "chol": 309.0,
+      "thalach": 147.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.8299239293030151
+  },
+  {
+    "patient": {
+      "age": 58.0,
+      "trestbps": 128.0,
+      "chol": 259.0,
+      "thalach": 130.0,
+      "oldpeak": 3.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.9707500358807646
+  },
+  {
+    "patient": {
+      "age": 50.0,
+      "trestbps": 144.0,
+      "chol": 200.0,
+      "thalach": 126.0,
+      "oldpeak": 0.9,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.9034323136084913
+  },
+  {
+    "patient": {
+      "age": 55.0,
+      "trestbps": 130.0,
+      "chol": 262.0,
+      "thalach": 155.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 0.0
+    },
+    "risk": 0.21190633930398167
+  },
+  {
+    "patient": {
+      "age": 62.0,
+      "trestbps": 150.0,
+      "chol": 244.0,
+      "thalach": 154.0,
+      "oldpeak": 1.4,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.6095409414680776
+  },
+  {
+    "patient": {
+      "age": 37.0,
+      "trestbps": 120.0,
+      "chol": 215.0,
+      "thalach": 170.0,
+      "oldpeak": 0.0,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.013383419503584135
+  },
+  {
+    "patient": {
+      "age": 38.0,
+      "trestbps": 120.0,
+      "chol": 231.0,
+      "thalach": 182.0,
+      "oldpeak": 3.8,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 1.0,
+      "restecg": 0.0
+    },
+    "risk": 0.4465523081736134
+  },
+  {
+    "patient": {
+      "age": 41.0,
+      "trestbps": 130.0,
+      "chol": 214.0,
+      "thalach": 168.0,
+      "oldpeak": 2.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 2.0
+    },
+    "risk": 0.2882111384538465
+  },
+  {
+    "patient": {
+      "age": 66.0,
+      "trestbps": 178.0,
+      "chol": 228.0,
+      "thalach": 165.0,
+      "oldpeak": 1.0,
+      "sex": 0.0,
+      "fbs": 1.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.6119249350073785
+  },
+  {
+    "patient": {
+      "age": 52.0,
+      "trestbps": 112.0,
+      "chol": 230.0,
+      "thalach": 160.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.3880818334481195
+  },
+  {
+    "patient": {
+      "age": 56.0,
+      "trestbps": 120.0,
+      "chol": 193.0,
+      "thalach": 162.0,
+      "oldpeak": 1.9,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 1.0,
+      "restecg": 2.0
+    },
+    "risk": 0.27443433011198654
+  },
+  {
+    "patient": {
+      "age": 46.0,
+      "trestbps": 105.0,
+      "chol": 204.0,
+      "thalach": 172.0,
+      "oldpeak": 0.0,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 0.0
+    },
+    "risk": 0.017112008415219676
+  },
+  {
+    "patient": {
+      "age": 46.0,
+      "trestbps": 138.0,
+      "chol": 243.0,
+      "thalach": 152.0,
+      "oldpeak": 0.0,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.398784693030871
+  },
+  {
+    "patient": {
+      "age": 64.0,
+      "trestbps": 130.0,
+      "chol": 303.0,
+      "thalach": 122.0,
+      "oldpeak": 2.0,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.6647124157188715
+  },
+  {
+    "patient": {
+      "age": 59.0,
+      "trestbps": 138.0,
+      "chol": 271.0,
+      "thalach": 182.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.5463799653499996
+  },
+  {
+    "patient": {
+      "age": 41.0,
+      "trestbps": 112.0,
+      "chol": 268.0,
+      "thalach": 172.0,
+      "oldpeak": 0.0,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 3.0,
+      "restecg": 2.0
+    },
+    "risk": 0.047408434227000334
+  },
+  {
+    "patient": {
+      "age": 54.0,
+      "trestbps": 108.0,
+      "chol": 267.0,
+      "thalach": 167.0,
+      "oldpeak": 0.0,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 2.0
+    },
+    "risk": 0.031246428659951312
+  },
+  {
+    "patient": {
+      "age": 39.0,
+      "trestbps": 94.0,
+      "chol": 199.0,
+      "thalach": 179.0,
+      "oldpeak": 0.0,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.007455772246036593
+  },
+  {
+    "patient": {
+      "age": 53.0,
+      "trestbps": 123.0,
+      "chol": 282.0,
+      "thalach": 95.0,
+      "oldpeak": 2.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.9599202156763342
+  },
+  {
+    "patient": {
+      "age": 63.0,
+      "trestbps": 108.0,
+      "chol": 269.0,
+      "thalach": 169.0,
+      "oldpeak": 1.8,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.46498663744059515
+  },
+  {
+    "patient": {
+      "age": 34.0,
+      "trestbps": 118.0,
+      "chol": 210.0,
+      "thalach": 192.0,
+      "oldpeak": 0.7,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 0.0
+    },
+    "risk": 0.01600211112780576
+  },
+  {
+    "patient": {
+      "age": 47.0,
+      "trestbps": 112.0,
+      "chol": 204.0,
+      "thalach": 143.0,
+      "oldpeak": 0.1,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.43735428516640346
+  },
+  {
+    "patient": {
+      "age": 67.0,
+      "trestbps": 152.0,
+      "chol": 277.0,
+      "thalach": 172.0,
+      "oldpeak": 0.0,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.04800953422481935
+  },
+  {
+    "patient": {
+      "age": 54.0,
+      "trestbps": 110.0,
+      "chol": 206.0,
+      "thalach": 108.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.8479536163726307
+  },
+  {
+    "patient": {
+      "age": 66.0,
+      "trestbps": 112.0,
+      "chol": 212.0,
+      "thalach": 132.0,
+      "oldpeak": 0.1,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.829204262872149
+  },
+  {
+    "patient": {
+      "age": 52.0,
+      "trestbps": 136.0,
+      "chol": 196.0,
+      "thalach": 169.0,
+      "oldpeak": 0.1,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 2.0
+    },
+    "risk": 0.034444105381356324
+  },
+  {
+    "patient": {
+      "age": 55.0,
+      "trestbps": 180.0,
+      "chol": 327.0,
+      "thalach": 117.0,
+      "oldpeak": 3.4,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 1.0
+    },
+    "risk": 0.9704676547516305
+  },
+  {
+    "patient": {
+      "age": 49.0,
+      "trestbps": 118.0,
+      "chol": 149.0,
+      "thalach": 126.0,
+      "oldpeak": 0.8,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 2.0
+    },
+    "risk": 0.27698847355245126
+  },
+  {
+    "patient": {
+      "age": 74.0,
+      "trestbps": 120.0,
+      "chol": 269.0,
+      "thalach": 121.0,
+      "oldpeak": 0.2,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 2.0,
+      "restecg": 2.0
+    },
+    "risk": 0.3478562123148713
+  },
+  {
+    "patient": {
+      "age": 54.0,
+      "trestbps": 160.0,
+      "chol": 201.0,
+      "thalach": 163.0,
+      "oldpeak": 0.0,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.036989252802127136
+  },
+  {
+    "patient": {
+      "age": 54.0,
+      "trestbps": 122.0,
+      "chol": 286.0,
+      "thalach": 116.0,
+      "oldpeak": 3.2,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.9790055733155114
+  },
+  {
+    "patient": {
+      "age": 56.0,
+      "trestbps": 130.0,
+      "chol": 283.0,
+      "thalach": 103.0,
+      "oldpeak": 1.6,
+      "sex": 1.0,
+      "fbs": 1.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.9676230893648022
+  },
+  {
+    "patient": {
+      "age": 46.0,
+      "trestbps": 120.0,
+      "chol": 249.0,
+      "thalach": 144.0,
+      "oldpeak": 0.8,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.6910797636770369
+  },
+  {
+    "patient": {
+      "age": 49.0,
+      "trestbps": 134.0,
+      "chol": 271.0,
+      "thalach": 162.0,
+      "oldpeak": 0.0,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 0.0
+    },
+    "risk": 0.0436932415696537
+  },
+  {
+    "patient": {
+      "age": 42.0,
+      "trestbps": 120.0,
+      "chol": 295.0,
+      "thalach": 162.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 0.0
+    },
+    "risk": 0.14757958761772805
+  },
+  {
+    "patient": {
+      "age": 41.0,
+      "trestbps": 110.0,
+      "chol": 235.0,
+      "thalach": 153.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 0.0
+    },
+    "risk": 0.12233578463650005
+  },
+  {
+    "patient": {
+      "age": 41.0,
+      "trestbps": 126.0,
+      "chol": 306.0,
+      "thalach": 163.0,
+      "oldpeak": 0.0,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 0.0
+    },
+    "risk": 0.03710538287029553
+  },
+  {
+    "patient": {
+      "age": 49.0,
+      "trestbps": 130.0,
+      "chol": 269.0,
+      "thalach": 163.0,
+      "oldpeak": 0.0,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.1473449410871858
+  },
+  {
+    "patient": {
+      "age": 61.0,
+      "trestbps": 134.0,
+      "chol": 234.0,
+      "thalach": 145.0,
+      "oldpeak": 2.6,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 1.0,
+      "restecg": 0.0
+    },
+    "risk": 0.4606785244550231
+  },
+  {
+    "patient": {
+      "age": 60.0,
+      "trestbps": 120.0,
+      "chol": 178.0,
+      "thalach": 96.0,
+      "oldpeak": 0.0,
+      "sex": 0.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.08558098745364483
+  },
+  {
+    "patient": {
+      "age": 67.0,
+      "trestbps": 120.0,
+      "chol": 237.0,
+      "thalach": 71.0,
+      "oldpeak": 1.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.9198871223103123
+  },
+  {
+    "patient": {
+      "age": 58.0,
+      "trestbps": 100.0,
+      "chol": 234.0,
+      "thalach": 156.0,
+      "oldpeak": 0.1,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.4140439674056503
+  },
+  {
+    "patient": {
+      "age": 47.0,
+      "trestbps": 110.0,
+      "chol": 275.0,
+      "thalach": 118.0,
+      "oldpeak": 1.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.8997826257161243
+  },
+  {
+    "patient": {
+      "age": 52.0,
+      "trestbps": 125.0,
+      "chol": 212.0,
+      "thalach": 168.0,
+      "oldpeak": 1.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.5144900439637902
+  },
+  {
+    "patient": {
+      "age": 62.0,
+      "trestbps": 128.0,
+      "chol": 208.0,
+      "thalach": 140.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 2.0
+    },
+    "risk": 0.3432507941181639
+  },
+  {
+    "patient": {
+      "age": 57.0,
+      "trestbps": 110.0,
+      "chol": 201.0,
+      "thalach": 126.0,
+      "oldpeak": 1.5,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.8602802532659592
+  },
+  {
+    "patient": {
+      "age": 58.0,
+      "trestbps": 146.0,
+      "chol": 218.0,
+      "thalach": 105.0,
+      "oldpeak": 2.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.9170412052657586
+  },
+  {
+    "patient": {
+      "age": 64.0,
+      "trestbps": 128.0,
+      "chol": 263.0,
+      "thalach": 105.0,
+      "oldpeak": 0.2,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.8990753746912146
+  },
+  {
+    "patient": {
+      "age": 51.0,
+      "trestbps": 120.0,
+      "chol": 295.0,
+      "thalach": 157.0,
+      "oldpeak": 0.6,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 2.0
+    },
+    "risk": 0.06513563529351779
+  },
+  {
+    "patient": {
+      "age": 43.0,
+      "trestbps": 115.0,
+      "chol": 303.0,
+      "thalach": 181.0,
+      "oldpeak": 1.2,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.4798538794527298
+  },
+  {
+    "patient": {
+      "age": 42.0,
+      "trestbps": 120.0,
+      "chol": 209.0,
+      "thalach": 173.0,
+      "oldpeak": 0.0,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.013648819904719285
+  },
+  {
+    "patient": {
+      "age": 67.0,
+      "trestbps": 106.0,
+      "chol": 223.0,
+      "thalach": 142.0,
+      "oldpeak": 0.3,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.21481392026617965
+  },
+  {
+    "patient": {
+      "age": 76.0,
+      "trestbps": 140.0,
+      "chol": 197.0,
+      "thalach": 116.0,
+      "oldpeak": 1.1,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 1.0
+    },
+    "risk": 0.2753511792138115
+  },
+  {
+    "patient": {
+      "age": 70.0,
+      "trestbps": 156.0,
+      "chol": 245.0,
+      "thalach": 143.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 2.0
+    },
+    "risk": 0.4956985680523467
+  },
+  {
+    "patient": {
+      "age": 57.0,
+      "trestbps": 124.0,
+      "chol": 261.0,
+      "thalach": 141.0,
+      "oldpeak": 0.3,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 0.0
+    },
+    "risk": 0.28902434097088264
+  },
+  {
+    "patient": {
+      "age": 44.0,
+      "trestbps": 118.0,
+      "chol": 242.0,
+      "thalach": 149.0,
+      "oldpeak": 0.3,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.030365855627871065
+  },
+  {
+    "patient": {
+      "age": 58.0,
+      "trestbps": 136.0,
+      "chol": 319.0,
+      "thalach": 152.0,
+      "oldpeak": 0.0,
+      "sex": 0.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 2.0
+    },
+    "risk": 0.11705083132675118
+  },
+  {
+    "patient": {
+      "age": 60.0,
+      "trestbps": 150.0,
+      "chol": 240.0,
+      "thalach": 171.0,
+      "oldpeak": 0.9,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 1.0,
+      "restecg": 0.0
+    },
+    "risk": 0.046807970361375933
+  },
+  {
+    "patient": {
+      "age": 44.0,
+      "trestbps": 120.0,
+      "chol": 226.0,
+      "thalach": 169.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.07623825630390559
+  },
+  {
+    "patient": {
+      "age": 61.0,
+      "trestbps": 138.0,
+      "chol": 166.0,
+      "thalach": 125.0,
+      "oldpeak": 3.6,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.9778277756652124
+  },
+  {
+    "patient": {
+      "age": 42.0,
+      "trestbps": 136.0,
+      "chol": 315.0,
+      "thalach": 125.0,
+      "oldpeak": 1.8,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.9255513475851047
+  },
+  {
+    "patient": {
+      "age": 52.0,
+      "trestbps": 128.0,
+      "chol": 204.0,
+      "thalach": 156.0,
+      "oldpeak": 1.0,
+      "sex": 1.0,
+      "fbs": 1.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.7519540648431298
+  },
+  {
+    "patient": {
+      "age": 59.0,
+      "trestbps": 126.0,
+      "chol": 218.0,
+      "thalach": 134.0,
+      "oldpeak": 2.2,
+      "sex": 1.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.47168140379054585
+  },
+  {
+    "patient": {
+      "age": 40.0,
+      "trestbps": 152.0,
+      "chol": 223.0,
+      "thalach": 181.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.35581012238508586
+  },
+  {
+    "patient": {
+      "age": 42.0,
+      "trestbps": 130.0,
+      "chol": 180.0,
+      "thalach": 150.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.1021160202418829
+  },
+  {
+    "patient": {
+      "age": 61.0,
+      "trestbps": 140.0,
+      "chol": 207.0,
+      "thalach": 138.0,
+      "oldpeak": 1.9,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.9399027340150786
+  },
+  {
+    "patient": {
+      "age": 66.0,
+      "trestbps": 160.0,
+      "chol": 228.0,
+      "thalach": 138.0,
+      "oldpeak": 2.3,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.9372834878029173
+  },
+  {
+    "patient": {
+      "age": 46.0,
+      "trestbps": 140.0,
+      "chol": 311.0,
+      "thalach": 120.0,
+      "oldpeak": 1.8,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.9401070215268812
+  },
+  {
+    "patient": {
+      "age": 71.0,
+      "trestbps": 112.0,
+      "chol": 149.0,
+      "thalach": 125.0,
+      "oldpeak": 1.6,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.41862576321071215
+  },
+  {
+    "patient": {
+      "age": 59.0,
+      "trestbps": 134.0,
+      "chol": 204.0,
+      "thalach": 162.0,
+      "oldpeak": 0.8,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 1.0,
+      "restecg": 0.0
+    },
+    "risk": 0.15605201290713147
+  },
+  {
+    "patient": {
+      "age": 64.0,
+      "trestbps": 170.0,
+      "chol": 227.0,
+      "thalach": 155.0,
+      "oldpeak": 0.6,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 1.0,
+      "restecg": 2.0
+    },
+    "risk": 0.3734975126015778
+  },
+  {
+    "patient": {
+      "age": 66.0,
+      "trestbps": 146.0,
+      "chol": 278.0,
+      "thalach": 152.0,
+      "oldpeak": 0.0,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 2.0
+    },
+    "risk": 0.09430168389213686
+  },
+  {
+    "patient": {
+      "age": 39.0,
+      "trestbps": 138.0,
+      "chol": 220.0,
+      "thalach": 152.0,
+      "oldpeak": 0.0,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.026705708361492934
+  },
+  {
+    "patient": {
+      "age": 57.0,
+      "trestbps": 154.0,
+      "chol": 232.0,
+      "thalach": 164.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 2.0
+    },
+    "risk": 0.30651840961547056
+  },
+  {
+    "patient": {
+      "age": 58.0,
+      "trestbps": 130.0,
+      "chol": 197.0,
+      "thalach": 131.0,
+      "oldpeak": 0.6,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.3016059205526077
+  },
+  {
+    "patient": {
+      "age": 57.0,
+      "trestbps": 110.0,
+      "chol": 335.0,
+      "thalach": 143.0,
+      "oldpeak": 3.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.9445276235123735
+  },
+  {
+    "patient": {
+      "age": 47.0,
+      "trestbps": 130.0,
+      "chol": 253.0,
+      "thalach": 179.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.08417517099310151
+  },
+  {
+    "patient": {
+      "age": 55.0,
+      "trestbps": 128.0,
+      "chol": 205.0,
+      "thalach": 130.0,
+      "oldpeak": 2.0,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 1.0
+    },
+    "risk": 0.766081961584849
+  },
+  {
+    "patient": {
+      "age": 35.0,
+      "trestbps": 122.0,
+      "chol": 192.0,
+      "thalach": 174.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 0.0
+    },
+    "risk": 0.07351065635537389
+  },
+  {
+    "patient": {
+      "age": 61.0,
+      "trestbps": 148.0,
+      "chol": 203.0,
+      "thalach": 161.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.5340881078707491
+  },
+  {
+    "patient": {
+      "age": 58.0,
+      "trestbps": 114.0,
+      "chol": 318.0,
+      "thalach": 140.0,
+      "oldpeak": 4.4,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 1.0
+    },
+    "risk": 0.9698239855624802
+  },
+  {
+    "patient": {
+      "age": 58.0,
+      "trestbps": 170.0,
+      "chol": 225.0,
+      "thalach": 146.0,
+      "oldpeak": 2.8,
+      "sex": 0.0,
+      "fbs": 1.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.8783104936079428
+  },
+  {
+    "patient": {
+      "age": 58.0,
+      "trestbps": 125.0,
+      "chol": 220.0,
+      "thalach": 144.0,
+      "oldpeak": 0.4,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 0.0
+    },
+    "risk": 0.262422064706485
+  },
+  {
+    "patient": {
+      "age": 56.0,
+      "trestbps": 130.0,
+      "chol": 221.0,
+      "thalach": 163.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 2.0
+    },
+    "risk": 0.2292892043519371
+  },
+  {
+    "patient": {
+      "age": 56.0,
+      "trestbps": 120.0,
+      "chol": 240.0,
+      "thalach": 169.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 0.0
+    },
+    "risk": 0.1394366466110579
+  },
+  {
+    "patient": {
+      "age": 67.0,
+      "trestbps": 152.0,
+      "chol": 212.0,
+      "thalach": 150.0,
+      "oldpeak": 0.8,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 2.0
+    },
+    "risk": 0.41797339850595683
+  },
+  {
+    "patient": {
+      "age": 55.0,
+      "trestbps": 132.0,
+      "chol": 342.0,
+      "thalach": 166.0,
+      "oldpeak": 1.2,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 0.0
+    },
+    "risk": 0.10761682736897007
+  },
+  {
+    "patient": {
+      "age": 44.0,
+      "trestbps": 120.0,
+      "chol": 169.0,
+      "thalach": 144.0,
+      "oldpeak": 2.8,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.8713255833755237
+  },
+  {
+    "patient": {
+      "age": 63.0,
+      "trestbps": 140.0,
+      "chol": 187.0,
+      "thalach": 144.0,
+      "oldpeak": 4.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.9774133052800853
+  },
+  {
+    "patient": {
+      "age": 63.0,
+      "trestbps": 124.0,
+      "chol": 197.0,
+      "thalach": 136.0,
+      "oldpeak": 0.0,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.3752595266853527
+  },
+  {
+    "patient": {
+      "age": 41.0,
+      "trestbps": 120.0,
+      "chol": 157.0,
+      "thalach": 182.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 0.0
+    },
+    "risk": 0.06054023701771826
+  },
+  {
+    "patient": {
+      "age": 59.0,
+      "trestbps": 164.0,
+      "chol": 176.0,
+      "thalach": 90.0,
+      "oldpeak": 1.0,
+      "sex": 1.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 2.0
+    },
+    "risk": 0.938092371828543
+  },
+  {
+    "patient": {
+      "age": 57.0,
+      "trestbps": 140.0,
+      "chol": 241.0,
+      "thalach": 123.0,
+      "oldpeak": 0.2,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.5390932538737041
+  },
+  {
+    "patient": {
+      "age": 45.0,
+      "trestbps": 110.0,
+      "chol": 264.0,
+      "thalach": 132.0,
+      "oldpeak": 1.2,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 1.0,
+      "restecg": 0.0
+    },
+    "risk": 0.2234038747129899
+  },
+  {
+    "patient": {
+      "age": 68.0,
+      "trestbps": 144.0,
+      "chol": 193.0,
+      "thalach": 141.0,
+      "oldpeak": 3.4,
+      "sex": 1.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.9277051668294144
+  },
+  {
+    "patient": {
+      "age": 57.0,
+      "trestbps": 130.0,
+      "chol": 131.0,
+      "thalach": 115.0,
+      "oldpeak": 1.2,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "cp": 4.0,
+      "restecg": 0.0
+    },
+    "risk": 0.8694220156562013
+  },
+  {
+    "patient": {
+      "age": 57.0,
+      "trestbps": 130.0,
+      "chol": 236.0,
+      "thalach": 174.0,
+      "oldpeak": 0.0,
+      "sex": 0.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 2.0,
+      "restecg": 2.0
+    },
+    "risk": 0.049535569992460414
+  },
+  {
+    "patient": {
+      "age": 38.0,
+      "trestbps": 138.0,
+      "chol": 175.0,
+      "thalach": 173.0,
+      "oldpeak": 0.0,
+      "sex": 1.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "cp": 3.0,
+      "restecg": 0.0
+    },
+    "risk": 0.06631115059800168
+  }
+]

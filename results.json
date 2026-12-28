@@ -1,0 +1,54 @@
+{
+  "cleveland": {
+    "patients": 303,
+    "with_disease": 139,
+    "always_guess_commonest": 0.5412541254125413,
+    "accuracy": 0.7848184818481848,
+    "sensitivity": 0.7266187050359711,
+    "specificity": 0.8341463414634145,
+    "auc": 0.8697183716441481,
+    "accuracy_range": [
+      0.768976897689769,
+      0.7953795379537953
+    ]
+  },
+  "cleveland_with_imaging": {
+    "accuracy": 0.8409240924092408,
+    "sensitivity": 0.7892086330935253,
+    "specificity": 0.8847560975609756,
+    "auc": 0.9057159150728197,
+    "accuracy_range": [
+      0.8250825082508251,
+      0.8547854785478548
+    ]
+  },
+  "other_hospitals": {
+    "hungarian": {
+      "patients": 293,
+      "with_disease": 106,
+      "always_guess_commonest": 0.6382252559726962,
+      "accuracy": 0.8088737201365188,
+      "sensitivity": 0.7830188679245284,
+      "specificity": 0.8235294117647058,
+      "auc": 0.8776107355463627
+    },
+    "switzerland": {
+      "patients": 123,
+      "with_disease": 115,
+      "always_guess_commonest": 0.9349593495934959,
+      "accuracy": 0.7560975609756098,
+      "sensitivity": 0.7739130434782608,
+      "specificity": 0.5,
+      "auc": 0.7608695652173912
+    },
+    "va": {
+      "patients": 199,
+      "with_disease": 148,
+      "always_guess_commonest": 0.7437185929648241,
+      "accuracy": 0.7587939698492462,
+      "sensitivity": 0.8581081081081081,
+      "specificity": 0.47058823529411764,
+      "auc": 0.7333068362480127
+    }
+  }
+}
